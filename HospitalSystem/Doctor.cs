@@ -26,12 +26,12 @@ namespace Hospital
             this.isavaible = isavaible;
         }
 
-                    //manage appointments with a patient.
+                    // appointments
         public void manageappointments(Patient patient)
         {
             Console.WriteLine($"Doctor {Name} with Patient {patient.Name} ");
         }
-             // display information about a patient.
+             // show patient data
         public void Printinfo(Patient patient)
         {
             Console.WriteLine(Name);

@@ -10,9 +10,9 @@ namespace Hospital
         {
             try
             {
-                Appointment Appoint = new Appointment();  // Create a new appointment instance.
+                Appointment Appoint = new Appointment(); 
 
-                // input patient details.
+                // patient data
                 Console.Write("Enter patient's name: ");
                 string name = Console.ReadLine();
 
@@ -46,7 +46,7 @@ namespace Hospital
                     Doctor doctor1 = new Doctor("youssef", "Dentist", "Phone: 01000000001", true  );
                     Console.WriteLine("Enter schedule: ");
                     schedule = Console.ReadLine();
-                    // add patients appointment with dr. youssef.
+                    // appointment with dr youssef
 
                    if (doctor1 == null) {
                         Console.WriteLine(  "cant  appointment with doctor because is null");
@@ -103,7 +103,7 @@ namespace Hospital
                     Console.WriteLine("invalid choice. Please enter 1, 2, 3.");
                 }
 
-                // Exception handling for invalid input or unexpected errors.
+                // wrong input
             }
             catch (FormatException)
             {
